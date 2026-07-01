@@ -1,0 +1,16 @@
+Client Booking Company Policy Document
+
+The company provides appointment booking services for local businesses. Staff members can define availability windows, clients can create bookings, and the platform sends reminder notifications before scheduled sessions.
+
+Key rules:
+1. Clients must book appointments at least two hours before the selected time.
+2. Staff availability must be visible before bookings can be confirmed.
+3. Cancelled bookings are not counted as active appointments.
+4. Reminder emails should be sent before the appointment time when SMTP is configured.
+5. Calendar exports help clients save appointment events in external calendar applications.
+
+Limitations:
+The system does not currently support payment processing, WhatsApp notifications, or two-way Google Calendar sync. These features are planned as future improvements.
+
+Security:
+The platform should use JWT authentication, hashed passwords, and role-based access control for clients, staff, and administrators.
